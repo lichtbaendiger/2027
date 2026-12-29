@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frohes neues Jahr 2027!</title>
+<meta name="description" content="Ein Neujahrsgruß vom Meer. Mit Ton am schönsten.">
+<meta name="theme-color" content="#0a1030">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Frohes neues Jahr 2027!">
+<meta property="og:description" content="Ein Neujahrsgruß vom Meer. Mit Ton am schönsten.">
+<meta property="og:url" content="https://lichtbaendiger.github.io/2027/">
+<meta property="og:image" content="https://lichtbaendiger.github.io/2027/assets/vorschau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a1030'/%3E%3Cg stroke='%23ffd27a' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M16 5v6M16 21v6M5 16h6M21 16h6M8.2 8.2l4.3 4.3M19.5 19.5l4.3 4.3M23.8 8.2l-4.3 4.3M12.5 19.5l-4.3 4.3'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="assets/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-phase="laden">
+<canvas id="szene" role="img" aria-label="Ihr seht uns zwei Arm in Arm auf einem Felsen am Meer. Es wird Nacht, ein Feuerwerk steigt auf, und am Himmel funkelt die Zahl 2027."></canvas>
+
+<main>
+  <section id="start">
+    <h1>Noch ist es 2026.</h1>
+    <button id="los" type="button">Nacht werden lassen</button>
+    <p>Mit Ton am schönsten</p>
+  </section>
+
+  <section id="gruss" aria-live="polite">
+    <h2>Frohes neues Jahr!</h2>
+    <p>Wir wünschen euch Glück, Gesundheit und&nbsp;viele Tage am Meer.</p>
+  </section>
+</main>
+
+<div id="knoepfe">
+  <button id="ton" type="button" aria-pressed="true" aria-label="Ton">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="an" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="aus" d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+  </button>
+  <button id="nochmal" type="button" aria-label="Noch einmal von vorn">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.2-5.1M5 4.5v4h4"/></svg>
+  </button>
+</div>
+
+<script src="ton.js"></script>
+<script src="szene.js"></script>
+</body>
+</html>
