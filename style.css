@@ -65,6 +65,7 @@ body[data-phase=nacht] #knoepfe,body[data-phase=jahr] #knoepfe{opacity:1;visibil
 /* Ohne WebGL: fertiges Bild statt Animation */
 body[data-phase=bild]{background:var(--nacht) url(assets/vorschau.jpg) center/cover no-repeat}
 body[data-phase=bild] canvas{display:none}
+@media (orientation:portrait){body[data-phase=bild]{background-image:url(assets/vorschau-hoch.jpg)}}
 
 @media (max-height:480px){
   section{padding-top:3rem;padding-bottom:calc(.9rem + env(safe-area-inset-bottom))}
